@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "title": "E-commerce Platform",
+    "shortDescription": "Full-featured e-commerce web app built with Angular, featuring product filtering and a reactive cart system.",
+    "projectTags": ["Angular", "Bootstrap", "RxJS", "Web API"],
+    "description": "A comprehensive e-commerce application focused on user experience. Data is fetched from a real API and handled using Observables to ensure high performance and real-time updates. This project showcases my ability to build complex SPAs with Angular.",
+    "objectif": [
+      "Build a professional and easy-to-navigate UI.",
+      "Manage cart state effectively using RxJS.",
+      "Integrate with external RESTful APIs.",
+      "Ensure full responsiveness across all devices."
+    ],
+    "techUsed": [
+      {
+        "title": "Frontend",
+        "names": ["Angular", "TypeScript", "Bootstrap 5", "HTML5", "CSS3"]
+      },
+      {
+        "title": "State & API",
+        "names": ["RxJS", "HttpClient Module", "Restful API"]
+      }
+    ],
+    "demoUrl": "https://698c077233c276e8abf23a32--ecommercefinalproject.netlify.app/",
+    "repoUrl": "https://github.com/remasmahdy/E-commerce",
+    "imgURL": [
+      {
+        "url": "assets/images/photo_2026-02-28_17-43-11.jpg",
+        "title": "E-commerce Homepage"
+      }
+    ],
+    "results": "Delivered a stable and fast application, gaining a deep understanding of data management in Angular.",
+    "whatLearned": [
+      "Mastering Angular Standalone components.",
+      "Using custom Pipes and Directives for data display.",
+      "Advanced debugging and API error handling."
+    ],
+    "personalData": {
+      "urlImg": "assets/images/profile/photo_2025-08-06_00-06-58.jpg",
+      "name": "Remas Mahdy",
+      "role": "Front-End Developer"
+    }
+  },
+  {
+    "id": 2,
+    "title": "CRUD System",
+    "shortDescription": "Dynamic management system for handling data operations with local persistence.",
+    "projectTags": ["JavaScript", "Bootstrap", "Local Storage", "DOM"],
+    "description": "A functional CRUD application that allows users to Create, Read, Update, and Delete entries. I used Bootstrap for styling and JavaScript for logic, implementing local storage to keep data even after page refresh.",
+    "objectif": [
+      "Implement full CRUD functionality.",
+      "Use Local Storage for data persistence.",
+      "Build a responsive UI using Bootstrap.",
+      "Practice clean JavaScript DOM manipulation."
+    ],
+    "techUsed": [
+      {
+        "title": "Frontend",
+        "names": ["JavaScript (ES6+)", "Bootstrap 5", "HTML5", "CSS3"]
+      },
+      {
+        "title": "Storage",
+        "names": ["Browser Local Storage"]
+      }
+    ],
+    "demoUrl": "https://remasmahdy.github.io/crud/",
+    "repoUrl": "https://github.com/remasmahdy/crud",
+    "imgURL": [
+      {
+        "url": "assets/images/projects/photo_2026-02-28_17-46-18.jpg",
+        "title": "CRUD System Preview"
+      }
+    ],
+    "results": "Developed a reliable data management tool that demonstrates my core JavaScript and Bootstrap skills.",
+    "whatLearned": [
+      "Effective DOM manipulation techniques.",
+      "Data persistence strategies using Web Storage API.",
+      "Responsive layout design with Bootstrap grids."
+    ],
+    "personalData": {
+      "urlImg": "assets/images/profile/photo_2025-08-06_00-06-58.jpg",
+      "name": "Remas Mahdy",
+      "role": "Front-End Developer"
+    }
+  }
+]

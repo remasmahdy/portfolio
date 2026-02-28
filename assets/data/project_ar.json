@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "title": "منصة التجارة الإلكترونية",
+    "shortDescription": "تطبيق ويب متكامل للتجارة الإلكترونية مبني باستخدام Angular، يتميز بنظام تصفية المنتجات وسلة تسوق تفاعلية.",
+    "projectTags": ["Angular", "Bootstrap", "RxJS", "Web API"],
+    "description": "تطبيق تجارة إلكترونية شامل يركز على تجربة المستخدم. يتم جلب البيانات من API حقيقي ومعالجتها باستخدام Observables لضمان الأداء العالي وتحديث البيانات لحظياً. يبرز هذا المشروع قدرتي على بناء تطبيقات SPA معقدة باستخدام Angular.",
+    "objectif": [
+      "بناء واجهة مستخدم احترافية وسهلة التنقل.",
+      "إدارة حالة سلة التسوق بفعالية باستخدام RxJS.",
+      "التكامل مع واجهات برمجة التطبيقات RESTful الخارجية.",
+      "ضمان التجاوب الكامل مع جميع أنواع الأجهزة."
+    ],
+    "techUsed": [
+      {
+        "title": "الواجهة الأمامية (Frontend)",
+        "names": ["Angular", "TypeScript", "Bootstrap 5", "HTML5", "CSS3"]
+      },
+      {
+        "title": "الحالة والبيانات (State & API)",
+        "names": ["RxJS", "HttpClient Module", "Restful API"]
+      }
+    ],
+    "demoUrl": "https://698c077233c276e8abf23a32--ecommercefinalproject.netlify.app/",
+    "repoUrl": "https://github.com/remasmahdy/E-commerce",
+    "imgURL": [
+      {
+        "url": "assets/images/photo_2026-02-28_17-43-11.jpg",
+        "title": "الصفحة الرئيسية للمتجر"
+      }
+    ],
+    "results": "تم تسليم تطبيق مستقر وسريع، مع اكتساب فهم عميق لإدارة البيانات في Angular وأداء الويب التجاري.",
+    "whatLearned": [
+      "إتقان مكونات Angular Standalone.",
+      "استخدام Pipes و Directives مخصصة لعرض البيانات.",
+      "تصحيح الأخطاء المتقدم والتعامل مع أخطاء الـ API."
+    ],
+    "personalData": {
+      "urlImg": "assets/images/profile/photo_2025-08-06_00-06-58.jpg",
+      "name": "ريماس مهدي",
+      "role": "مطورة واجهات أمامية"
+    }
+  },
+  {
+    "id": 2,
+    "title": "نظام CRUD",
+    "shortDescription": "نظام إدارة ديناميكي للتعامل مع العمليات الأساسية للبيانات مع خاصية الحفظ المحلي.",
+    "projectTags": ["JavaScript", "Bootstrap", "Local Storage", "DOM"],
+    "description": "تطبيق CRUD وظيفي يسمح للمستخدمين بإنشاء وقراءة وتحديث وحذف المدخلات. استخدمت Bootstrap للتنسيق و JavaScript للمنطق البرمجي، مع تنفيذ التخزين المحلي (Local Storage) للحفاظ على البيانات حتى بعد تحديث الصفحة.",
+    "objectif": [
+      "تنفيذ وظائف CRUD كاملة.",
+      "استخدام التخزين المحلي لاستمرارية البيانات.",
+      "بناء واجهة مستخدم متجاوبة باستخدام Bootstrap.",
+      "ممارسة التلاعب النظيف بـ JavaScript DOM."
+    ],
+    "techUsed": [
+      {
+        "title": "الواجهة الأمامية (Frontend)",
+        "names": ["JavaScript (ES6+)", "Bootstrap 5", "HTML5", "CSS3"]
+      },
+      {
+        "title": "التخزين (Storage)",
+        "names": ["Browser Local Storage"]
+      }
+    ],
+    "demoUrl": "https://remasmahdy.github.io/crud/",
+    "repoUrl": "https://github.com/remasmahdy/crud",
+    "imgURL": [
+      {
+        "url": "assets/images/projects/photo_2026-02-28_17-46-18.jpg",
+        "title": "معاينة نظام CRUD"
+      }
+    ],
+    "results": "تطوير أداة موثوقة لإدارة البيانات تستعرض مهاراتي الأساسية في JavaScript و Bootstrap.",
+    "whatLearned": [
+      "تقنيات فعالة للتلاعب بالـ DOM.",
+      "استراتيجيات استمرارية البيانات باستخدام Web Storage API.",
+      "تصميم تخطيط متجاوب باستخدام شبكات Bootstrap."
+    ],
+    "personalData": {
+      "urlImg": "assets/images/profile/photo_2025-08-06_00-06-58.jpg",
+      "name": "ريماس مهدي",
+      "role": "مطورة واجهات أمامية"
+    }
+  }
+]

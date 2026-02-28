@@ -1,0 +1,47 @@
+{
+  "HEADER": {
+    "NAV": { "HOME": "Home", "PROJECTS": "Projects", "ABOUT": "About", "CONTACT": "Contact" },
+    "TOGGLE_THEME": "Toggle Theme",
+    "MENU": "Menu"
+  },
+  "MENU": {
+    "MENU": "Menu",
+    "PROJECTS": "Projects",
+    "ABOUT": "About",
+    "CONTACT": "Contact",
+    "CLOSE": "Close Menu"
+  },
+  "HERO": {
+    "ARIA_LABEL": "portfolio website",
+    "NAME": "Remas Mahdy", 
+    "ROLE": "Front-End Developer",
+    "TEXT1": "Modern",
+    "TEXT2": "Clean",
+    "TEXT3": "Scalable",
+    "TEXTHERO": "Software Engineer",
+    "TECH_TITLE": "Technologies I use"
+  },
+  "PROJECTS_SECTION": {
+    "TITLE": "My Projects",
+    "LOADING": "Loading Projects..."
+  },
+  "ABOUT": {
+    "TITLE": "About Me",
+    "PAR_1": "Hi, I'm a Software Engineering student with a deep passion for building interactive and user-friendly web applications. My journey in tech is driven by a desire to turn complex problems into simple, beautiful digital experiences.",
+    "PAR_2": "I specialize in Front-End development, heavily utilizing Angular to create high-performance Single Page Applications (SPA). I have a strong foundation in Bootstrap and Tailwind CSS for crafting responsive designs that work perfectly on any device.",
+    "PAR_3": "In February 2026, I achieved a significant milestone by earning my Front-End Developer certification from Route Academy. This experience refined my skills in Git, GitHub, and modern development workflows, allowing me to build organized and maintainable code.",
+    "PAR_4": "I've successfully delivered projects like a full E-commerce platform, a dynamic CRUD system, I'm always eager to learn new technologies and collaborate on innovative projects.",
+    "GITHUB": "GitHub"
+  },
+  "CONTACT": {
+    "TITLE": "Get In Touch",
+    "EMAIL": "remasmahdy9@gmail.com",
+    "LINKEDIN": "LinkedIn",
+    "GITHUB": "GitHub"
+  },
+  "FOOTER": {
+    "NAME": "Remas Mahdy",
+    "SWISS_MADE": "Handcrafted with ❤️",
+    "DEVELOPED_WITH": "Built with Angular"
+  }
+}
